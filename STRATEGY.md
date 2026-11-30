@@ -16,7 +16,7 @@ butter 70 g = 7%. Dough ~1,780 g → about 44 rings at 40 g. Fry 170–175°C,
 - B, warm Saturday-kitchen prose: 24 — most delicious, but 1,113 chars.
 - C, baker's-percentages voice: 20 — technical, least appetising, no milk temp.
 - D, hand-knead beginner voice: 23 — plainest, but 1,082 chars.
-- Winner: B, re-cut as B3 — B's voice + numbered steps, 980 chars, 1,000 bytes.
+- Winner: B, re-cut as B3 — B's voice + numbered steps, 996 chars, 1,018 bytes.
 
 ## Why B3 wins
 Completeness first (all 7 ingredients with amounts, 6 timed steps, 2 toppings,
